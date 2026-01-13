@@ -1,0 +1,8 @@
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f7f7f8; color:#111; padding:24px; }
+.app-wrapper { max-width:700px; margin:0 auto; }
+.todo-form { display:flex; gap:8px; margin-bottom:16px }
+.todo-form input { flex:1; padding:8px }
+.todo-list { list-style:none; padding:0; margin:0 }
+.todo-list li { display:flex; align-items:center; justify-content:space-between; background:#fff; padding:8px 12px; margin-bottom:8px; border-radius:6px; }
+.todo-list li.completed span { text-decoration:line-through; opacity:0.7 }
+.todo-list .del { background:#ff4d4f; color:#fff; border:none; padding:6px 10px; border-radius:4px }
